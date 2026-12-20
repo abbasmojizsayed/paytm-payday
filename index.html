@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Payday separates operating cashflow from core capital with a protected monthly liquidity model."
+    />
+    <title>Payday — Protect Your Operating Cashflow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav-shell">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Payday home">
+          <span>pay</span><span class="brand-accent">day</span>
+        </a>
+        <div class="nav-links">
+          <button type="button" class="nav-page active" data-page="overview">Overview</button>
+          <button type="button" class="nav-page" data-page="planner">Planner</button>
+          <button type="button" class="nav-page" data-page="payments">Payments</button>
+          <button type="button" class="nav-page" data-page="protection">Protection</button>
+        </div>
+        <button type="button" class="nav-cta" data-page="planner">Plan my month <span aria-hidden="true">→</span></button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" data-view="overview">
+        <div class="hero-grid container">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> Operating cashflow, protected</p>
+            <h1>Safeguard yourself from <em>May-Day</em></h1>
+            <p class="hero-lede">
+              Separate operating cashflow from core capital to avoid daily counterparty risk.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#model">Explore the model</a>
+              <a class="text-link" href="#workflow">See how it works <span>↓</span></a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Cashflow separation diagram">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="flow-card">
+              <div class="flow-source">
+                <span class="source-label">Operating budget</span>
+                <strong>₹40,000</strong>
+              </div>
+              <div class="flow-lines" aria-hidden="true">
+                <span class="flow-line line-fixed"></span>
+                <span class="flow-line line-daily"></span>
+                <span class="flow-line line-wealth"></span>
+                <i class="dot dot-a"></i><i class="dot dot-b"></i><i class="dot dot-c"></i>
+              </div>
+              <div class="flow-tranches">
+                <span><i class="dot fixed"></i><b>55%</b> Fixed</span>
+                <span><i class="dot daily"></i><b>20%</b> Daily reserve</span>
+                <span><i class="dot wealth"></i><b>25%</b> Wealth protection</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="model section" id="model" data-view="overview">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow"><span></span> Monthly liquidity model</p>
+            <h2>Every rupee has a job.</h2>
+            <p>A monthly sweep divides the operating budget into three clear tranches.</p>
+          </div>
+
+          <div class="allocation-panel">
+            <div class="budget-control">
+              <label for="budget">Monthly operating budget</label>
+              <div class="budget-input">
+                <span>₹</span>
+                <input id="budget" type="number" min="1000" step="1000" value="40000" />
+              </div>
+            </div>
+            <div class="allocation-bar" aria-label="Budget allocation">
+              <div class="bar-fixed" style="width:55%"><strong>55%</strong><span>Fixed</span></div>
+              <div class="bar-daily" style="width:20%"><strong>20%</strong><span>Daily</span></div>
+              <div class="bar-wealth" style="width:25%"><strong>25%</strong><span>Wealth</span></div>
+            </div>
+            <div class="allocation-results">
+              <article>
+                <span class="swatch fixed"></span>
+                <div><p>Fixed obligations</p><strong id="fixedAmount">₹22,000</strong></div>
+              </article>
+              <article>
+                <span class="swatch daily"></span>
+                <div><p>Daily offline reserve</p><strong id="dailyAmount">₹8,000</strong></div>
+              </article>
+              <article>
+                <span class="swatch wealth"></span>
+                <div><p>Wealth protection</p><strong id="wealthAmount">₹10,000</strong></div>
+              </article>
+            </div>
+          </div>
+
+          <div class="month-end">
+            <div class="month-end-source">
+              <span>Unused reserve</span>
+              <strong id="unusedAmount">₹0</strong>
+            </div>
+            <div class="month-end-arrow" aria-hidden="true">→</div>
+            <div class="outcomes">
+              <article class="outcome-next">
+                <span>10%</span>
+                <p>Reduce next month's sweep</p>
+              </article>
+              <article class="outcome-save">
+                <span>10%</span>
+                <p>Move to core savings</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workflow section" id="workflow" data-view="overview">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow"><span></span> Daily operations</p>
+            <h2>Scheduled. Settled. Protected.</h2>
+          </div>
+          <div class="workflow-grid">
+            <article>
+              <div class="step-icon">01</div>
+              <h3>Virtual sub-ledgers</h3>
+              <p>Three tranches managed as accounting tags within one Full-KYC wallet ID.</p>
+            </article>
+            <article>
+              <div class="step-icon">02</div>
+              <h3>Automated scheduling</h3>
+              <p>Bills and SIPs trigger two days before due date with automatic retry logic.</p>
+            </article>
+            <article class="active-step">
+              <div class="step-icon">03</div>
+              <h3>Payment success?</h3>
+              <p>Every scheduled transaction is checked and reconciled automatically.</p>
+            </article>
+            <article>
+              <div class="step-icon">04</div>
+              <h3>Offline settlement</h3>
+              <p>Eligible payments clear on-wallet or through UPI Lite.</p>
+            </article>
+            <article>
+              <div class="step-icon">05</div>
+              <h3>Refund-to-source</h3>
+              <p>Failed payments return to the originating tranche, preserving budget accuracy.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="protection section" id="protection" data-view="overview">
+        <div class="container protection-grid">
+          <div class="protection-copy">
+            <p class="eyebrow light"><span></span> May-Day lock</p>
+            <h2>Your core account stays out of daily reach.</h2>
+            <p>
+              An active protection layer isolates your primary bank account from everyday payment risk.
+            </p>
+            <ul class="check-list">
+              <li><span>✓</span> Pre-auth checks</li>
+              <li><span>✓</span> May-Day lock</li>
+            </ul>
+          </div>
+          <div class="protection-cards">
+            <article>
+              <span class="protection-number">01</span>
+              <div>
+                <h3>Other services keep working</h3>
+                <p>Your primary bank account continues operating normally.</p>
+              </div>
+            </article>
+            <article>
+              <span class="protection-number">02</span>
+              <div>
+                <h3>QR exposure is limited</h3>
+                <p>Scam risk is capped to the active tranche balance.</p>
+              </div>
+            </article>
+            <article>
+              <span class="protection-number">03</span>
+              <div>
+                <h3>Unauthorized drains stop</h3>
+                <p>Bank-mandate permissions cannot bypass the May-Day lock.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="benefits section" data-view="overview">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow"><span></span> Platform value</p>
+            <h2>Benefits on both sides of the payment.</h2>
+          </div>
+          <div class="benefit-grid">
+            <article>
+              <span>01</span>
+              <h3>Higher ADB</h3>
+              <p>Keep more sticky float in regulated escrow rails instead of repeated daily reloads.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Lower BFSI CAC</h3>
+              <p>Run recurring obligations through one relationship instead of paid cross-selling.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Cleaner underwriting</h3>
+              <p>Observe live obligation discipline to support lower-risk micro-credit pricing.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>Lower operational drag</h3>
+              <p>Reduce CBS timeouts, failed retries, and dispute support costs with ledger settlement.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="flywheel section" data-view="overview">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow"><span></span> Paytm AI</p>
+            <h2>A smarter merchant flywheel.</h2>
+          </div>
+          <div class="flywheel-grid">
+            <article>
+              <span>AI</span>
+              <h3>AI Router</h3>
+              <p>Shift sweeps and bill payments to the healthiest rail during peak traffic or downtime.</p>
+            </article>
+            <div class="flywheel-arrow" aria-hidden="true">→</div>
+            <article>
+              <span>CF</span>
+              <h3>Cashflow sizing</h3>
+              <p>Analyze bill cycles to recommend the monthly sweep without idle cash or mid-month shortfalls.</p>
+            </article>
+            <div class="flywheel-arrow" aria-hidden="true">→</div>
+            <article>
+              <span>B2B</span>
+              <h3>Platform utility</h3>
+              <p>Route merchant payouts and refunds directly into scoped wallet buckets.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="comparison section" id="compare" data-view="overview">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow"><span></span> Payment setup</p>
+            <h2>Choose the right rail for each rupee.</h2>
+          </div>
+          <div class="comparison-table" role="table" aria-label="Payday versus bank-linked UPI">
+            <div class="comparison-head" role="row">
+              <div role="columnheader">Payday</div>
+              <div role="columnheader">Comparison criteria</div>
+              <div role="columnheader">Bank-linked UPI</div>
+            </div>
+            <div class="comparison-row" role="row">
+              <div role="cell"><strong>Operating expenses</strong><p>Recurring bills and reserves stay in scoped tranches.</p></div>
+              <div role="rowheader">Use case</div>
+              <div role="cell"><strong>Direct bank rails</strong><p>Large capital investments remain on direct bank rails.</p></div>
+            </div>
+            <div class="comparison-row" role="row">
+              <div role="cell"><strong>Ledger-tracked</strong><p>Failure rates are measured on settled flows.</p></div>
+              <div role="rowheader">Failure tracking</div>
+              <div role="cell"><strong>Bank-dependent</strong><p>Failure rates are measured across bank-linked UPI.</p></div>
+            </div>
+            <div class="comparison-row" role="row">
+              <div role="cell"><strong>Scoped losses</strong><p>Mean loss is limited to the originating tranche.</p></div>
+              <div role="rowheader">Average rupee loss</div>
+              <div role="cell"><strong>Account-level</strong><p>Disputed losses can affect the linked bank account.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="app-page" data-view="planner" hidden>
+        <div class="container app-container">
+          <div class="app-heading">
+            <div>
+              <p class="eyebrow"><span></span> Sweep planner</p>
+              <h1>Build your monthly plan.</h1>
+            </div>
+            <label class="month-picker">Month <input id="planMonth" type="month" /></label>
+          </div>
+
+          <div class="planner-grid">
+            <section class="planner-card">
+              <h2>Operating budget</h2>
+              <label class="large-money" for="plannerBudget"><span>₹</span><input id="plannerBudget" type="number" min="1000" step="1000" value="40000" /></label>
+              <label class="range-label" for="plannerRange">Adjust sweep <span id="rangeValue">₹40,000</span></label>
+              <input id="plannerRange" class="budget-range" type="range" min="10000" max="100000" step="1000" value="40000" />
+              <div class="recommendation"><span>AI recommendation</span><strong id="recommendation">Healthy sweep range</strong></div>
+            </section>
+
+            <section class="planner-card allocation-editor">
+              <div class="allocation-editor-head"><h2>Tranche allocation</h2><button id="resetAllocation" type="button">Reset</button></div>
+              <label><span><i class="legend fixed"></i>Fixed obligations</span><strong id="plannerFixed">₹22,000</strong></label>
+              <input id="fixedInput" type="range" min="40" max="70" value="55" />
+              <label><span><i class="legend daily"></i>Daily reserve</span><strong id="plannerDaily">₹8,000</strong></label>
+              <input id="dailyInput" type="range" min="10" max="30" value="20" />
+              <label><span><i class="legend wealth"></i>Wealth protection</span><strong id="plannerWealth">₹10,000</strong></label>
+              <input id="wealthInput" type="range" min="10" max="40" value="25" />
+              <p id="allocationStatus" class="allocation-status">Allocation totals 100%</p>
+            </section>
+          </div>
+
+          <section class="month-summary">
+            <h2>Month-end projection</h2>
+            <div class="summary-grid">
+              <article><span>Next-month reduction</span><strong id="sweepReduction">₹4,000</strong></article>
+              <article><span>Core savings</span><strong id="coreSavings">₹4,000</strong></article>
+              <article><span>Unused reserve</span><strong id="unusedReserve">₹8,000</strong></article>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="app-page" data-view="payments" hidden>
+        <div class="container app-container">
+          <div class="app-heading">
+            <div>
+              <p class="eyebrow"><span></span> Payment operations</p>
+              <h1>Scheduled payments.</h1>
+            </div>
+            <button id="openPaymentForm" type="button" class="button button-primary">Add payment</button>
+          </div>
+
+          <div class="payment-stats">
+            <article><span>Due this month</span><strong id="dueCount">4</strong></article>
+            <article><span>Scheduled amount</span><strong id="scheduledAmount">₹18,450</strong></article>
+            <article><span>Success rate</span><strong>99.2%</strong></article>
+          </div>
+
+          <form id="paymentForm" class="payment-form" hidden>
+            <label>Payment name<input id="paymentName" required type="text" placeholder="House rent" /></label>
+            <label>Amount<input id="paymentAmount" required type="number" min="1" placeholder="12000" /></label>
+            <label>Date<input id="paymentDate" required type="date" /></label>
+            <label>Tranche
+              <select id="paymentTranche"><option>Fixed obligations</option><option>Daily reserve</option><option>Wealth protection</option></select>
+            </label>
+            <button type="submit" class="button button-primary">Schedule</button>
+          </form>
+
+          <div class="payment-list">
+            <div class="payment-list-head"><strong>Upcoming</strong><span>Status</span><span>Tranche</span><span>Amount</span></div>
+            <div id="paymentRows"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="app-page" data-view="protection" hidden>
+        <div class="container app-container">
+          <div class="app-heading">
+            <div>
+              <p class="eyebrow"><span></span> May-Day controls</p>
+              <h1>Protect the primary account.</h1>
+            </div>
+            <span id="lockBadge" class="lock-badge">Lock active</span>
+          </div>
+
+          <div class="controls-grid">
+            <article class="control-card">
+              <div><span class="control-icon">M</span><h2>May-Day lock</h2></div>
+              <p>Block bank-mandate drains outside approved operational payments.</p>
+              <button class="toggle on" id="maydayToggle" type="button" role="switch" aria-checked="true"><span></span></button>
+            </article>
+            <article class="control-card">
+              <div><span class="control-icon">Q</span><h2>QR limit</h2></div>
+              <p>Cap QR payments to the remaining daily reserve balance.</p>
+              <button class="toggle on" id="qrToggle" type="button" role="switch" aria-checked="true"><span></span></button>
+            </article>
+            <article class="control-card">
+              <div><span class="control-icon">A</span><h2>Pre-authorisation</h2></div>
+              <p>Require confirmation before a new merchant or mandate receives access.</p>
+              <button class="toggle on" id="authToggle" type="button" role="switch" aria-checked="true"><span></span></button>
+            </article>
+          </div>
+
+          <section class="risk-summary">
+            <div><span>Risk posture</span><strong id="riskPosture">Protected</strong></div>
+            <div class="risk-meter"><span id="riskMeter"></span></div>
+            <p id="riskText">All recommended safeguards are active.</p>
+          </section>
+        </div>
+      </section>
+
+      <section class="cta-section" data-view="overview">
+        <div class="container cta-inner">
+          <div>
+            <p class="eyebrow light"><span></span> Start protected</p>
+            <h2>Put every monthly obligation in the right place.</h2>
+          </div>
+          <a class="button button-light" href="#model">Build my sweep <span>→</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer data-view="overview">
+      <div class="container footer-inner">
+        <a class="brand" href="#top"><span>pay</span><span class="brand-accent">day</span></a>
+        <p>Protect the everyday. Preserve the essential.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
